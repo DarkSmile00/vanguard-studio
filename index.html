@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vanguard Studio — Crafting Digital Flagships for Ambitious Brands</title>
+    <meta
+      name="description"
+      content="Vanguard Studio is a luxury digital architecture studio in London and Tokyo crafting flagship web platforms, brand systems, and bespoke AI experiences."
+    />
+    <meta property="og:title" content="Vanguard Studio — Crafting Digital Flagships for Ambitious Brands" />
+    <meta
+      property="og:description"
+      content="Vanguard Studio is a luxury digital architecture studio in London and Tokyo crafting flagship web platforms, brand systems, and bespoke AI experiences."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('vanguard_theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f7f6f2] text-[#0b0b0e] dark:bg-[#070709] dark:text-[#fafaf9] antialiased selection:bg-[#e5c07b]/30 selection:text-[#0b0b0e] dark:selection:text-[#fafaf9]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

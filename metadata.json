@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Studio",
+  "description": "Crafting Digital Flagships for Ambitious Brands — luxury editorial creative agency & interactive showcase with AI Concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
